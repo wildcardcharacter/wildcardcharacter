@@ -37,9 +37,6 @@ An independent research project exploring 5G networks, SDR, cellular architectur
 
 `5G SA` · `SDR` · `srsRAN` · `Open5GS` · `Research in progress`
 
-**Jellyfin Theme Songs Studio**  
-A studio for creating theme songs for Jellyfin. *In development.*
-
 ### 👀 On the radar
 
 **RuleForge** — A tiny DSL for rules.
