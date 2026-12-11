@@ -31,8 +31,6 @@ A Linux desktop app for inspecting files, comparing two files, and finding dupli
 
 `Rust` · `egui` · `SHA-256` · `Linux` · `Alpha`
 
-### 👀 On the radar
-
 
 
 ---
