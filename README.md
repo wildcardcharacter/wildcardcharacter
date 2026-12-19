@@ -26,11 +26,10 @@ or are simply fun to build.
 
 ### 🔬 Projects
 
-**[FileDNA](https://github.com/wildcardcharacter/FileDNA)**  
-A Linux desktop app for inspecting files, comparing two files, and finding duplicates by their SHA-256 fingerprints. Export results as JSON or CSV.
+**[Luma](https://github.com/wildcardcharacter/Luma)**  
+A personal ebook library for Windows to organize books, look up metadata, convert DRM-free EPUBs to MOBI or AZW3, and send books to a connected Kindle.
 
-`Rust` · `egui` · `SHA-256` · `Linux` · `Alpha`
-
+`PowerShell` · `Windows 11` · `EPUB` · `Kindle`
 
 
 ---
